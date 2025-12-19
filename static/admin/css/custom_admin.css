@@ -1,0 +1,545 @@
+/* فایل: static/admin/css/custom_admin.css */
+
+/* تنظیمات کلی */
+:root {
+    --primary-color: #007cba;
+    --secondary-color: #6c757d;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #17a2b8;
+    --light-color: #f8f9fa;
+    --dark-color: #343a40;
+    --border-radius: 8px;
+    --box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    --transition: all 0.3s ease;
+}
+
+/* بهبود header admin */
+#header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #005a8b 100%);
+    box-shadow: var(--box-shadow);
+    border-bottom: none;
+}
+
+#header h1 {
+    color: white;
+    font-weight: 600;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+#header a:link, #header a:visited {
+    color: rgba(255,255,255,0.9);
+    transition: var(--transition);
+}
+
+#header a:hover {
+    color: white;
+    text-decoration: none;
+}
+
+/* بهبود breadcrumbs */
+.breadcrumbs {
+    background: var(--light-color);
+    border-bottom: 1px solid #dee2e6;
+    padding: 12px 20px;
+    font-size: 14px;
+}
+
+.breadcrumbs a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.breadcrumbs a:hover {
+    color: #005a8b;
+    text-decoration: underline;
+}
+
+/* بهبود جدول‌ها */
+#result_list {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    border: none;
+    margin-top: 20px;
+}
+
+#result_list thead th {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    color: var(--dark-color);
+    font-weight: 600;
+    padding: 15px 10px;
+    border-bottom: 2px solid var(--primary-color);
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+#result_list tbody tr {
+    transition: var(--transition);
+    border-bottom: 1px solid #f1f3f4;
+}
+
+#result_list tbody tr:hover {
+    background-color: #f8f9ff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,123,186,0.1);
+}
+
+#result_list tbody td {
+    padding: 15px 10px;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+/* بهبود دکمه‌ها */
+.button, input[type=submit], input[type=button], .submit-row input, button {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #005a8b 100%);
+    border: none;
+    border-radius: var(--border-radius);
+    color: white;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: var(--transition);
+    box-shadow: 0 2px 8px rgba(0,123,186,0.3);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+}
+
+
+.button:hover, input[type=submit]:hover, input[type=button]:hover, .submit-row input:hover, button:hover {
+    background: linear-gradient(135deg, #005a8b 0%, #004a75 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,123,186,0.4);
+    color: white;
+    text-decoration: none;
+}
+
+.button:active, input[type=submit]:active, input[type=button]:active, .submit-row input:active, button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0,123,186,0.3);
+}
+
+/* دکمه‌های رنگی مختلف */
+.button.default, .default {
+    background: linear-gradient(135deg, var(--secondary-color) 0%, #5a6268 100%);
+}
+
+.button.default:hover, .default:hover {
+    background: linear-gradient(135deg, #5a6268 0%, #495057 100%);
+}
+
+/* بهبود فرم‌ها */
+.form-row {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    border-left: 4px solid var(--primary-color);
+}
+
+.form-row label {
+    font-weight: 600;
+    color: var(--dark-color);
+    margin-bottom: 8px;
+    display: block;
+}
+
+.form-row input, .form-row select, .form-row textarea {
+    border: 2px solid #e9ecef;
+    border-radius: var(--border-radius);
+    padding: 10px 15px;
+    transition: var(--transition);
+    width: 100%;
+    font-size: 14px;
+}
+
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0,123,186,0.1);
+    outline: none;
+}
+
+/* بهبود fieldsets */
+.module {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 20px;
+    overflow: hidden;
+    border: none;
+}
+
+.module h2 {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #005a8b 100%);
+    color: white;
+    padding: 15px 20px;
+    margin: 0;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.module .form-row {
+    margin: 0;
+    border-left: none;
+    box-shadow: none;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.module .form-row:last-child {
+    border-bottom: none;
+}
+
+/* بهبود پیام‌ها */
+.messagelist {
+    margin: 20px 0;
+    padding: 0;
+    list-style: none;
+}
+
+.messagelist li {
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    position: relative;
+    padding-left: 50px;
+    font-weight: 500;
+}
+
+.messagelist li:before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.messagelist .success {
+    background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+    color: #155724;
+    border-left: 4px solid var(--success-color);
+}
+
+.messagelist .success:before {
+    background: var(--success-color);
+    content: '✓';
+    color: white;
+    text-align: center;
+    line-height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.messagelist .error {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+    border-left: 4px solid var(--danger-color);
+}
+
+.messagelist .error:before {
+    background: var(--danger-color);
+    content: '✕';
+    color: white;
+    text-align: center;
+    line-height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.messagelist .warning {
+    background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+    color: #856404;
+    border-left: 4px solid var(--warning-color);
+}
+
+.messagelist .warning:before {
+    background: var(--warning-color);
+    content: '⚠';
+    color: white;
+    text-align: center;
+    line-height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* بهبود فیلترها */
+#changelist-filter {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    padding: 20px;
+    border: none;
+}
+
+#changelist-filter h2 {
+    background: var(--primary-color);
+    color: white;
+    padding: 10px 15px;
+    margin: -20px -20px 15px -20px;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#changelist-filter h3 {
+    color: var(--dark-color);
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#changelist-filter ul {
+    padding-left: 0;
+}
+
+#changelist-filter li {
+    list-style: none;
+    margin-bottom: 5px;
+}
+
+#changelist-filter a {
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: var(--transition);
+    display: block;
+}
+
+#changelist-filter a:hover {
+    background: rgba(0,123,186,0.1);
+    color: #005a8b;
+}
+
+#changelist-filter a.selected {
+    background: var(--primary-color);
+    color: white;
+    font-weight: 500;
+}
+
+/* بهبود جستجو */
+#changelist-search {
+    background: white;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 20px;
+}
+
+#changelist-search input[type="text"] {
+    border: 2px solid #e9ecef;
+    border-radius: var(--border-radius);
+    padding: 12px 15px;
+    font-size: 14px;
+    width: 300px;
+    transition: var(--transition);
+}
+
+#changelist-search input[type="text"]:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(0,123,186,0.1);
+    outline: none;
+}
+
+/* بهبود actions */
+.actions {
+    background: white;
+    padding: 15px 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-bottom: 20px;
+    border: none;
+}
+
+.actions select {
+    border: 2px solid #e9ecef;
+    border-radius: var(--border-radius);
+    padding: 8px 12px;
+    margin-right: 10px;
+    transition: var(--transition);
+}
+
+.actions select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+/* بهبود pagination */
+.paginator {
+    background: white;
+    padding: 15px 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-top: 20px;
+    text-align: center;
+}
+
+.paginator a {
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 0 2px;
+    border-radius: 4px;
+    transition: var(--transition);
+}
+
+.paginator a:hover {
+    background: rgba(0,123,186,0.1);
+}
+
+.paginator .this-page {
+    background: var(--primary-color);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* بهبود sidebar */
+#content-main {
+    background: #f8f9fa;
+    min-height: calc(100vh - 120px);
+    padding: 20px;
+}
+
+/* انیمیشن‌های ظریف */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.module, #result_list, .messagelist li {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* بهبود responsive */
+@media (max-width: 768px) {
+    #changelist-filter {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    #changelist {
+        margin-right: 0;
+    }
+    
+    #changelist-search input[type="text"] {
+        width: 100%;
+    }
+    
+    .form-row {
+        padding: 10px;
+    }
+    
+    #result_list {
+        font-size: 12px;
+    }
+    
+    #result_list th, #result_list td {
+        padding: 8px 5px;
+    }
+}
+
+/* استایل‌های سفارشی برای avatar ها */
+.user-avatar {
+    border-radius: 50%;
+    border: 3px solid var(--primary-color);
+    transition: var(--transition);
+}
+
+.user-avatar:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0,123,186,0.3);
+}
+
+/* بهبود status badges */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    transition: var(--transition);
+}
+
+.status-badge:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* بهبود role colors */
+.role-manager { color: var(--danger-color); font-weight: 600; }
+.role-chief { color: var(--warning-color); font-weight: 600; }
+.role-supervisor { color: var(--info-color); font-weight: 600; }
+.role-expert { color: var(--success-color); font-weight: 600; }
+
+/* بهبود loading states */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+    position: relative;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid var(--primary-color);
+    border-top: 2px solid transparent;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* بهبود tooltips */
+[title] {
+    position: relative;
+    cursor: help;
+}
+
+/* بهبود focus states */
+*:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* بهبود dark mode support */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --light-color: #2d3748;
+        --dark-color: #e2e8f0;
+    }
+    
+    body {
+        background-color: #1a202c;
+        color: #e2e8f0;
+    }
+    
+    .module, #result_list, .messagelist li {
+        background-color: #2d3748;
+        color: #e2e8f0;
+    }
+}

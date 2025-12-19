@@ -1,0 +1,107 @@
+/* استایل‌های سفارشی برای ادمین گزارش بارگیری */
+
+.dynamic-json-field {
+    font-family: 'Courier New', monospace;
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    direction: ltr;
+}
+
+.json-help-text {
+    background: #e3f2fd;
+    padding: 10px;
+    border-radius: 4px;
+    margin-top: 5px;
+    font-size: 12px;
+    direction: rtl;
+}
+
+.json-example {
+    background: #f5f5f5;
+    padding: 8px;
+    border-radius: 3px;
+    margin: 5px 0;
+    font-family: monospace;
+    direction: ltr;
+}
+
+.completion-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.completion-status.complete {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.completion-status.incomplete {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.details-summary {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.details-summary h4 {
+    margin-top: 0;
+    color: #495057;
+}
+
+.detail-item {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.json-field-container {
+    position: relative;
+}
+
+.json-add-button {
+    background: #007cba;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.json-add-button:hover {
+    background: #005a87;
+}
+
+.validation-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 8px;
+    border-radius: 4px;
+    margin-top: 5px;
+    border: 1px solid #f5c6cb;
+}
+
+.validation-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 8px;
+    border-radius: 4px;
+    margin-top: 5px;
+    border: 1px solid #c3e6cb;
+}
+.field-vehicle_plate {
+    vertical-align: middle !important;
+}
